@@ -1,31 +1,27 @@
-Codcli nao existente
+Documentação da Coluna — Indicador de Reclamação
+Nome da coluna
+Veri_tickets
+Objetivo
+A coluna tem como finalidade identificar se o cliente já realizou algum chamado/ticket de reclamação no sistema de suporte.
+Descrição
+O indicador foi criado a partir do cruzamento das informações de tickets/chamados com a base de clientes, permitindo identificar clientes que já registraram reclamações anteriormente.
+Regras de preenchimento
+•	"SIM" → cliente possui pelo menos um ticket de reclamação registrado. 
+•	"NAO" → cliente não possui tickets de reclamação registrados. 
+Exemplo
+                                    codcli	     Segmento   	   cliente_reclamacao
+                                    1001	       Administradora	  SIM
+                                    1002	         Administradora	  NAO
+                                    1003	         Administradora	  SIM
+Ideia de aplicação
+A ideia inicial é utilizar os clientes classificados como "NAO" — ou seja, clientes que nunca abriram tickets de reclamação — como referência de qualidade dentro de cada segmento.
+Dessa forma, quando surgir um problema recorrente em determinado segmento, será possível analisar esses clientes de referência para identificar:
+•	quais serviços utilizam
+•	padrões de comportamento
+•	possíveis diferenças operacionais
+•	serviços com melhor desempenho e menor índice de reclamações
+Com isso, os serviços e estratégias utilizados pelos clientes referência poderão servir como base para recomendações e melhorias nos demais clientes do mesmo segmento.
 
-[ 6995  6075 10000  4873  6435  3948  4951  3390  6350  6147  5552   836
-  2719  6691  5597  3642  1468  3105  4583  7256  7103  4688  3384  7108
-  4228  6374  4458  2891  6196  2545  7296  3389  4435  6558  4043  3646
-  6202  7001  1437  6626  1806  4757  2758  4504  2796  3379  4708  5464
-  6413  3614  7164  4898  5415  6369  4471  4196  3394  6593  6447  6636
-  5711  4357  3506  4914  3677  3599  4243  6931  4774  4953  4334  1436
-  6839  6327  4256  6950  7122  7029  2836  6817  6341  3603  6987  5159
-  5949  2550  3037  3495  7076  2890  6206  6531  5085  2570  5260  3565
-  4725  3751  2548  3727  2636  6290  4548  7196  3728  6496  6826  4768
-  2668  3738  2887  6547  6489  5591  2552  4522  3271  4443  5331  6474
-  3295  6267  6583  6926  7191  4482  6793  2546  2136  7195  7328  2210
-  1990  3716  5156  3001  2549  5064  7086  4081  6845  3475  3621  6420
-  6298  6889  6638  6343  6784  6123  6699  3230  7341  7055  7041  2191
-  6152  7173  6172  5277  6585  6538  6963  1500  6888  4169  2986  6763
-  2265  5822  7080  5232  5452  6808  5577  6982  6208  7343  5285  2341
-  6007  7088  6875  6762  6649  7245  5340  4292  6459  3871  1331  3094
-  7439  7010  7318  4930  5278  5471  6490  4728  6360  3473  6934  6906
-  5371  6160  4233  6971  3966  4491  7205  3970  2690  7435  5333  1403
-  2316  7383  7222  4893  5398  4110  3662  6543  6811  4895  4285  3122
-  4029  1472  6456  6754  6356   300  7509  6911   658  7552  7556  3246
-  7553  5942  6736  6115  7488  7591  4220  4790  7064  7496  6679  6809
-  3403  7599  7440  2551  3920  4586]
+Lógica utilizada
+A coluna foi gerada verificando a existência de tickets classificados como reclamação para cada cliente na base de suporte. Caso exista ao menos um registro, o cliente recebe "SIM"; caso contrário, "NAO".
 
-
-Informacoes importantes
-
-Taxa de clientes nulos (nao aparecem no clientes): 13.34
-Clientes sem movimentação no result28: 23.71%
-Total ausentes na tabela cliente:  258
